@@ -1,0 +1,14 @@
+<section class="card">
+  <h1>Downstream Administrative Logistics Platform</h1>
+  <p>
+    Centralized web interface for room reservations, service requests, vehicle requests,
+    purchase orders, delivery notes, invoices, suppliers, agents, and administrative records.
+  </p>
+</section>
+
+<section class="grid dashboard-grid">
+  <a class="card resource-card" *ngFor="let resource of resources" [routerLink]="['/records', resource.endpoint]">
+    <h3>{{ resource.label }}</h3>
+    <p class="small">Manage {{ resource.label | lowercase }}.</p>
+  </a>
+</section>

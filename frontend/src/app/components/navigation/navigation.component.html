@@ -1,0 +1,8 @@
+<header class="topbar">
+  <div class="brand" routerLink="/">Downstream Administrative Logistics</div>
+  <nav>
+    <a *ngFor="let resource of resources" [routerLink]="['/records', resource.endpoint]" routerLinkActive="active">
+      {{ resource.label }}
+    </a>
+  </nav>
+</header>
